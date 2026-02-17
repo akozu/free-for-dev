@@ -14,7 +14,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 # Table of Contents
 
-  * [Major Cloud Providers' Always-Free Limits](#major-cloud-providers)
+  * [Major Cloud Providers' Always-Free Limits - 1](#major-cloud-providers)
   * [Cloud management solutions](#cloud-management-solutions)
   * [Analytics, Events, and Statistics](#analytics-events-and-statistics)
   * [APIs, Data and ML](#apis-data-and-ml)
